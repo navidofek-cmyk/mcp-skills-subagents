@@ -43,6 +43,13 @@ bash examples/run_pipeline.sh
 - **pytest** — testování generované skillami
 - **Anthropic Python SDK** — subagent workflow
 
+## Ukázkový projekt postavený agentem
+
+> **DroneBrno** — meetup platforma pro dronové nadšence, postavená živě tímto agentem:
+> [github.com/navidofek-cmyk/drone-meetup](https://github.com/navidofek-cmyk/drone-meetup)
+
+Agent autonomně analyzoval web nepyvo.cz, navrhl architekturu, implementoval FastAPI backend + React frontend, přidal Docker Compose a nasadil na lokální síť — bez manuálních zásahů.
+
 ## Dokumentace
 
 Viz [docs/agent_setup_guide.md](docs/agent_setup_guide.md) pro úplný přehled konfigurace.
